@@ -22,9 +22,7 @@ Somewhat of a list in the "what fddp is" but here is a better list:
 * Convert HTML messages to JSON
 * List number of threads, messages, and words (more coming soon)
 * Compare 2 data sets (check if identical)
-* Soon: browser tools to explore messages
-* Soon: message reader (commandline or web or GUI)
-* Soon: more research tools (graphs, stats, etc)
+* Browser tools to explore messages (convert messages, read messages, graphs)
 
 ## The exact date you estimate you’ll be finished each major feature or milestone.
 Project is already started. I would like to spend a few classes per feature to add and more features may be added to the list on the way.
