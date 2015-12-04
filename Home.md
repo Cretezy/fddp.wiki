@@ -25,7 +25,7 @@ Somewhat of a list in the "what fddp is" but here is a better list:
 * Browser tools to explore messages (convert messages, read messages, graphs)
 
 ## The exact date you estimate you’ll be finished each major feature or milestone.
-Project is already started. I would like to spend a few classes per feature to add and more features may be added to the list on the way.
+Browser tool will be done by Decemeber 10.
 
 ##A few user stories.
 Tech-savy Facebook user, wants to see stats about their Facbeook messages.
